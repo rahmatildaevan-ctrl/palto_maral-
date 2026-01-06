@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palto Maral - Официальный сайт</title>
+    <style>
+        /* Яркий анимированный фон */
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2.5rem;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        /* Разноцветное название */
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #f321d7, #ffec61, #21d4fd);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        p { color: #555; font-size: 1.1rem; margin-bottom: 30px; }
+
+        /* Кнопки */
+        .btn {
+            display: block;
+            text-decoration: none;
+            padding: 16px;
+            margin: 12px 0;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .instagram {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc23b6, #bc1888);
+            color: white;
+        }
+
+        .phone {
+            background: #25D366; /* Зеленый цвет */
+            color: white;
+        }
+
+        /* Инструкция снизу */
+        .footer-info {
+            margin-top: 30px;
+            color: white;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 15px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>PALTO MARAL</h1>
+        <p>Ваш стиль начинается здесь</p>
+
+        <a href="https://www.instagram.com/palto_maral" target="_blank" class="btn instagram">Наш Instagram</a>
+        
+        <a href="tel:0708118118" class="btn phone">📞 Позвонить: 0708118118</a>
+    </div>
+
+    <div class="footer-info">
+        <strong>Как перейти на этот сайт:</strong><br>
+        1. Скопируйте ссылку из адресной строки браузера.<br>
+        2. Вставьте её в описание (Bio) вашего Instagram.<br>
+        3. Теперь клиенты смогут звонить вам в один клик!
+    </div>
+
+</body>
+</html>
